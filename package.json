@@ -1,0 +1,33 @@
+{
+  "name": "luma-hdr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --bun vite",
+    "build": "tsc --noEmit && bun --bun vite build && bun tools/offline.ts",
+    "preview": "bun --bun vite preview",
+    "test": "bun test tests",
+    "test:browser": "bun scripts/browser-check.ts",
+    "test:live": "bun scripts/live-check.ts",
+    "test:audio": "bun scripts/mix-check.ts && bun scripts/sync-check.ts",
+    "check:media": "bun scripts/verify-media.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@webgpu/types": "^0.1.74",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "web-naga": "^1.0.1"
+  }
+}

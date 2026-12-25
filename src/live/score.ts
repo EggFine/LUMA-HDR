@@ -1,0 +1,103 @@
+// The GPU and the fallback share stable effect ids. The performance order is
+// independent, so changing a cut never changes a shader's input or sound profile.
+export const effects = [
+  {
+    title: '引力之眼',
+    en: 'Event Horizon',
+    hint: '拖动扭转引力场，长按释放双极喷流',
+    accent: '#ffb768',
+    time: 2.1,
+    count: 22500,
+  },
+  {
+    title: '极夜潮汐',
+    en: 'Polar Tides',
+    hint: '轻触放出流星，拖动掀起极光',
+    accent: '#70fdd5',
+    time: 2.8,
+    count: 6400,
+  },
+  {
+    title: '光速穿行',
+    en: 'Hyperdrive',
+    hint: '左右移动改变航向，按住穿过星门',
+    accent: '#80d6ff',
+    time: 1.75,
+    count: 58000,
+  },
+  {
+    title: '琉璃幻相',
+    en: 'Liquid Prism',
+    hint: '拖动旋转琉璃，按住让光环交融',
+    accent: '#e5b3ff',
+    time: 1.1,
+    count: 7800,
+  },
+  {
+    title: '星火之夜',
+    en: 'Afterglow',
+    hint: '点击夜空放烟火，长按释放花火瀑布',
+    accent: '#ff9a87',
+    time: 2.25,
+    count: 61440,
+  },
+  {
+    title: '流光绘境',
+    en: 'Chromatic Flow',
+    hint: '划过屏幕绘出光迹，长按搅动色彩',
+    accent: '#e391ff',
+    time: 2.8,
+    count: 0,
+  },
+  {
+    title: '恒星风暴',
+    en: 'Solar Eruption',
+    hint: '拖动转动恒星，按住牵引日珥',
+    accent: '#ff9953',
+    time: 1.1,
+    count: 19000,
+  },
+  {
+    title: '雷霆深海',
+    en: 'Thunderfall',
+    hint: '按住引雷，左右拖动改变落点',
+    accent: '#93caff',
+    time: 2.78,
+    count: 7600,
+  },
+  {
+    title: '霓虹追逐',
+    en: 'Neon Run',
+    hint: '左右拖动变道，按住加速穿城',
+    accent: '#ff72cb',
+    time: 2.4,
+    count: 4800,
+  },
+  {
+    title: '幽蓝浮生',
+    en: 'Blue Drift',
+    hint: '移动引导水母，轻触唤醒生物光',
+    accent: '#87f5ff',
+    time: 1.3,
+    count: 5400,
+  },
+  {
+    title: '镜界回廊',
+    en: 'Kaleidoscope',
+    hint: '拖动旋转镜面，按住折叠空间',
+    accent: '#c4b2ff',
+    time: 2.42,
+    count: 0,
+  },
+  {
+    title: '风吹星野',
+    en: 'Fields of Light',
+    hint: '划过光穗掀起风浪，轻触点亮花海',
+    accent: '#ffd598',
+    time: 2.1,
+    count: 84000,
+  },
+] as const
+export const order = [6, 0, 7, 1, 8, 2, 9, 3, 10, 5, 11, 4] as const
+export const worlds = order.map((id) => ({ ...effects[id], id }))
+export const keys = '1234567890-='
