@@ -210,7 +210,7 @@ export default function Lab() {
         ? patterns[pattern].name
         : testing
           ? scenes[index].title
-          : tabs.find((t) => t.id === page)?.name) + ' · LUMA HDR'
+          : tabs.find((t) => t.id === page)?.name) + ' | LUMA HDR'
   }, [page, index, pattern, testing])
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

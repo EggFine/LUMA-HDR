@@ -97,7 +97,7 @@ export function Cards({ open, results, pq, display, help }: ListProps) {
           <div className="eyebrow">
             <span>TEST PATTERNS</span>
             <i />
-            {pq ? 'PQ · 10-BIT' : 'SDR'}
+            {pq ? 'PQ / 10-BIT' : 'SDR'}
           </div>
           <h1>专项测试</h1>
         </div>
@@ -213,7 +213,7 @@ function Ramp({ pq }: { pq: boolean }) {
       {[8, 10].map((bits) => (
         <div key={bits}>
           <small>
-            {bits}-bit{pq ? ' · PQ' : ' · SDR 预览'}
+            {bits}-bit{pq ? ' / PQ' : ' / SDR 预览'}
           </small>
           {pq ? (
             <img width="4096" height="32" alt="" src={'./patterns/ramp' + bits + '.avif'} />
@@ -287,7 +287,7 @@ export function PatternView({ pattern, pq, results, update, next, exit }: Patter
                 : '',
       ]
         .filter(Boolean)
-        .join(' · ')
+        .join(' / ')
   function mark(ok: boolean) {
     const copy = { ...results }
     if (current?.ok === ok && current.signal === signal && current.params === params) delete copy[id]
@@ -366,7 +366,7 @@ export function PatternView({ pattern, pq, results, update, next, exit }: Patter
         <h1>
           {data.name}
           <small>
-            {signal} · {data.spec}
+            {signal} / {data.spec}
           </small>
         </h1>
         <Pager next={next} />
@@ -488,7 +488,7 @@ export function PatternView({ pattern, pq, results, update, next, exit }: Patter
           </div>
           <span className="mini-help">
             <EyeOff size={15} />
-            静置隐藏 · H
+            静置隐藏 / H
           </span>
         </div>
       </div>

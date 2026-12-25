@@ -15,7 +15,7 @@ export interface Room {
 }
 export const rooms: Room[] = [
   {
-    title: '深空 · 引力回旋',
+    title: '深空 / 引力回旋',
     bed: 'rift',
     bedLevel: 0.6,
     accent: 'blast',
@@ -25,7 +25,7 @@ export const rooms: Room[] = [
     space: [66, 3.4, 1540, 0.58, 0.53],
   },
   {
-    title: '冰谷 · 远岸回声',
+    title: '冰谷 / 远岸回声',
     bed: 'ice',
     bedLevel: 0.21,
     accent: 'glass',
@@ -35,7 +35,7 @@ export const rooms: Room[] = [
     space: [83, 3.1, 7100, 0.72, 0.19],
   },
   {
-    title: '跃迁 · 掠行气流',
+    title: '跃迁 / 掠行气流',
     bed: 'warp',
     bedLevel: 0.32,
     accent: 'engine',
@@ -45,7 +45,7 @@ export const rooms: Room[] = [
     space: [12, 1.25, 6800, 0.28, 2.74],
   },
   {
-    title: '琉璃 · 近场折射',
+    title: '琉璃 / 近场折射',
     bed: 'prism',
     bedLevel: 0.22,
     accent: 'glass',
@@ -55,7 +55,7 @@ export const rooms: Room[] = [
     space: [17, 2.48, 8400, 0.71, 0.68],
   },
   {
-    title: '河港 · 花火回落',
+    title: '河港 / 花火回落',
     bed: 'harbor',
     bedLevel: 0.26,
     accent: 'shell',
@@ -65,7 +65,7 @@ export const rooms: Room[] = [
     space: [97, 2.76, 4100, 0.57, 0.38],
   },
   {
-    title: '墨池 · 贴耳涡流',
+    title: '墨池 / 贴耳涡流',
     bed: 'ink',
     bedLevel: 0.32,
     accent: 'bubble',
@@ -75,7 +75,7 @@ export const rooms: Room[] = [
     space: [8, 1.03, 3210, 0.28, 0.87],
   },
   {
-    title: '日冕 · 熔火喷流',
+    title: '日冕 / 熔火喷流',
     bed: 'sun',
     bedLevel: 0.5,
     accent: 'blast',
@@ -85,7 +85,7 @@ export const rooms: Room[] = [
     space: [39, 2.43, 3730, 0.39, 0.32],
   },
   {
-    title: '风暴 · 海面雷鸣',
+    title: '风暴 / 海面雷鸣',
     bed: 'storm',
     bedLevel: 0.34,
     accent: 'bolt',
@@ -95,7 +95,7 @@ export const rooms: Room[] = [
     space: [79, 3.7, 2510, 0.63, 0.22],
   },
   {
-    title: '夜城 · 隧道反射',
+    title: '夜城 / 隧道反射',
     bed: 'city',
     bedLevel: 0.48,
     accent: 'engine',
@@ -105,7 +105,7 @@ export const rooms: Room[] = [
     space: [21, 1.14, 5500, 0.38, 1.53],
   },
   {
-    title: '深海 · 静水浮游',
+    title: '深海 / 静水浮游',
     bed: 'jelly',
     bedLevel: 0.56,
     accent: 'bubble',
@@ -115,7 +115,7 @@ export const rooms: Room[] = [
     space: [46, 3.48, 980, 0.63, 0.22],
   },
   {
-    title: '镜厅 · 石壁回响',
+    title: '镜厅 / 石壁回响',
     bed: 'hall',
     bedLevel: 0.46,
     accent: 'glass',
@@ -125,7 +125,7 @@ export const rooms: Room[] = [
     space: [52, 4.05, 5820, 0.76, 0.84],
   },
   {
-    title: '旷野 · 风过光穗',
+    title: '旷野 / 风过光穗',
     bed: 'meadow',
     bedLevel: 0.32,
     accent: 'blast',

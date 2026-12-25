@@ -61,7 +61,10 @@ export function getPage(): Page {
 }
 export function getStored<T>(key: string, fallback: T): T {
   try {
-    return JSON.parse(localStorage.getItem('luma:' + key) ?? 'null') ?? fallback
+    let raw = localStorage.getItem('luma:' + key) ?? 'null'
+    // Preserve previous pattern observations when comparing or exporting their parameters.
+    if (key === 'results') raw = raw.replace(/ nits \p{P} (?=\d)/gu, ' nits / ')
+    return JSON.parse(raw) ?? fallback
   } catch {
     return fallback
   }

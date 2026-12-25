@@ -1,6 +1,6 @@
-# LUMA HDR · 光影宇宙
+# LUMA HDR
 
-**[在线体验 LUMA HDR](https://eggfine.github.io/HDRTest/)** · [杜比视界](https://eggfine.github.io/HDRTest/#dolby) · [专项测试](https://eggfine.github.io/HDRTest/#patterns)
+**[在线体验 LUMA HDR](https://eggfine.github.io/LUMA-HDR/)** | [杜比视界](https://eggfine.github.io/LUMA-HDR/#dolby) | [专项测试](https://eggfine.github.io/LUMA-HDR/#patterns)
 
 离线体验请按下方说明构建，然后双击 `dist/LUMA.html`。移动到其他电脑时请保留整个 `dist` 目录。
 
@@ -59,7 +59,7 @@ bun run build
 
 每次构建生成两种入口。直接在本机打开 `dist/LUMA.html`，或者将整个 `dist/` 发布到静态站点目录，使用 `index.html` 作为网页入口。开发时可选用 `bun run dev`。发布时保留 AVIF 色彩标记，MP4 使用 `video/mp4` 并支持 HTTP Range。内置媒体约 110 MB，首页不加载影片。
 
-推送到 `main` 时，[GitHub Actions](https://github.com/EggFine/HDRTest/actions/workflows/pages.yml) 会按锁文件安装依赖，运行单元测试和构建，再将 `dist/` 部署到 GitHub Pages。也可以从该工作流页面手动重新部署。
+推送到 `main` 时，[GitHub Actions](https://github.com/EggFine/LUMA-HDR/actions/workflows/pages.yml) 会按锁文件安装依赖，运行单元测试和构建，再将 `dist/` 部署到 GitHub Pages。也可以从该工作流页面手动重新部署。
 
 ## 可选画廊与工具
 

@@ -209,10 +209,10 @@ function Preferences({
             {output
               ? output.backend +
                 (output.ext && settings.range === 'extended' && !output.hdr
-                  ? ' · 扩展信号，由系统映射'
+                  ? ' / 扩展信号，由系统映射'
                   : output.hdr && settings.range !== 'standard'
-                    ? ' · HDR / Display P3'
-                    : ' · SDR')
+                    ? ' / HDR / Display P3'
+                    : ' / SDR')
               : '正在连接渲染器'}
           </p>
           {output?.ext && (
@@ -273,7 +273,7 @@ function Preferences({
         </>
       )}
       <div className="mix-reset">
-        <span>{listening ? 'M 音效 · R 重放光爆' : 'R 重放光爆 · H 隐藏 · F 全屏'}</span>
+        <span>{listening ? 'M 音效 / R 重放光爆' : 'R 重放光爆 / H 隐藏 / F 全屏'}</span>
         <button onClick={() => (listening ? setAudio(defaultMix) : set(defaults))}>恢复默认</button>
       </div>
       <nav className="more" aria-label="更多内容">
@@ -367,7 +367,7 @@ export function Show() {
     if ((e.target as Element).closest('.show-ui')) awake()
   }
   useEffect(() => {
-    document.title = 'LUMA HDR · 光影宇宙'
+    document.title = 'LUMA HDR'
     const live = new LiveEngine(
       host.current!,
       settings,
@@ -555,7 +555,7 @@ export function Show() {
             <button
               key={i}
               aria-label={w.title}
-              data-name={w.title + ' · ' + keys[i]}
+              data-name={w.title + ' (' + keys[i] + ')'}
               aria-keyshortcuts={keys[i]}
               onClick={() => choice(i)}
               aria-pressed={idx === i}

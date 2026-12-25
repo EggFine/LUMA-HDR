@@ -298,7 +298,7 @@ export function Viewer({ index, next, pq, compare, seconds, toggle, exit }: View
           />
           <div className="compare-labels">
             <span>SDR 参考</span>
-            <span>{pq ? 'HDR · PQ' : 'HDR 映射预览'}</span>
+            <span>{pq ? 'HDR / PQ' : 'HDR 映射预览'}</span>
           </div>
         </>
       )}
@@ -310,7 +310,7 @@ export function Viewer({ index, next, pq, compare, seconds, toggle, exit }: View
           {s.title}
           <small>{s.focus}</small>
         </h1>
-        {!compare && <span className="source">{pq ? 'HDR · PQ' : 'SDR 预览'}</span>}
+        {!compare && <span className="source">{pq ? 'HDR / PQ' : 'SDR 预览'}</span>}
         <button
           className="hud-icon fit-button"
           aria-label={fit ? '放大画面' : '显示完整画面'}

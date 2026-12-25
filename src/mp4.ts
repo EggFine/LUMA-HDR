@@ -93,5 +93,5 @@ export function describe(info: VideoInfo) {
     dv?.rpu ? '标有 RPU' : null,
   ]
     .filter(Boolean)
-    .join(' · ')
+    .join(' / ')
 }
